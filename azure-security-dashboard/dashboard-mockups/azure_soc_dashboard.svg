@@ -1,0 +1,122 @@
+<svg viewBox="0 0 1100 780" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="780" fill="#0f1620"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1100" height="60" fill="#151d2c"/>
+  <text x="30" y="37" font-size="20" font-weight="700" fill="#ffffff">Azure Security Monitoring — SOC Dashboard</text>
+  <text x="900" y="37" font-size="12" fill="#8b96a8">Last 24 Hours</text>
+  <circle cx="1060" cy="30" r="6" fill="#48bb78"/>
+  <text x="1000" y="35" font-size="11" fill="#8b96a8">Live</text>
+
+  <!-- KPI Cards -->
+  <rect x="30" y="85" width="245" height="90" rx="10" fill="#1a2436" stroke="#2d3a52" stroke-width="1"/>
+  <text x="50" y="112" font-size="12" fill="#8b96a8">Total Alerts (24h)</text>
+  <text x="50" y="150" font-size="30" font-weight="700" fill="#ffffff">247</text>
+  <text x="180" y="150" font-size="12" fill="#f56565">▲ 18%</text>
+
+  <rect x="290" y="85" width="245" height="90" rx="10" fill="#1a2436" stroke="#e53e3e" stroke-width="1.5"/>
+  <text x="310" y="112" font-size="12" fill="#fbb6b6">Critical Incidents</text>
+  <text x="310" y="150" font-size="30" font-weight="700" fill="#fc8181">6</text>
+  <text x="420" y="150" font-size="12" fill="#8b96a8">2 unresolved</text>
+
+  <rect x="550" y="85" width="245" height="90" rx="10" fill="#1a2436" stroke="#2d3a52" stroke-width="1"/>
+  <text x="570" y="112" font-size="12" fill="#8b96a8">Risky Sign-ins</text>
+  <text x="570" y="150" font-size="30" font-weight="700" fill="#f6ad55">34</text>
+  <text x="680" y="150" font-size="12" fill="#8b96a8">Impossible travel: 3</text>
+
+  <rect x="810" y="85" width="260" height="90" rx="10" fill="#1a2436" stroke="#2d3a52" stroke-width="1"/>
+  <text x="830" y="112" font-size="12" fill="#8b96a8">MFA Failures</text>
+  <text x="830" y="150" font-size="30" font-weight="700" fill="#ecc94b">19</text>
+  <text x="900" y="150" font-size="12" fill="#8b96a8">Top user: j.smith</text>
+
+  <!-- Alert severity bar chart -->
+  <rect x="30" y="200" width="500" height="270" rx="10" fill="#1a2436" stroke="#2d3a52" stroke-width="1"/>
+  <text x="50" y="228" font-size="14" font-weight="700" fill="#ffffff">Alerts by Severity</text>
+
+  <text x="60" y="270" font-size="12" fill="#a0aec0">Critical</text>
+  <rect x="140" y="255" width="180" height="20" rx="4" fill="#e53e3e"/>
+  <text x="330" y="270" font-size="12" fill="#e2e8f0">6</text>
+
+  <text x="60" y="305" font-size="12" fill="#a0aec0">High</text>
+  <rect x="140" y="290" width="320" height="20" rx="4" fill="#dd6b20"/>
+  <text x="470" y="305" font-size="12" fill="#e2e8f0">58</text>
+
+  <text x="60" y="340" font-size="12" fill="#a0aec0">Medium</text>
+  <rect x="140" y="325" width="270" height="20" rx="4" fill="#d69e2e"/>
+  <text x="420" y="340" font-size="12" fill="#e2e8f0">89</text>
+
+  <text x="60" y="375" font-size="12" fill="#a0aec0">Low</text>
+  <rect x="140" y="360" width="230" height="20" rx="4" fill="#38a169"/>
+  <text x="380" y="375" font-size="12" fill="#e2e8f0">94</text>
+
+  <text x="50" y="420" font-size="12" fill="#718096">Top alert category: Sign-in anomaly detection (Azure AD Identity Protection)</text>
+  <text x="50" y="442" font-size="12" fill="#718096">Second: Privileged role assignment outside change window</text>
+
+  <!-- Sign-in trend line chart -->
+  <rect x="550" y="200" width="520" height="270" rx="10" fill="#1a2436" stroke="#2d3a52" stroke-width="1"/>
+  <text x="570" y="228" font-size="14" font-weight="700" fill="#ffffff">Sign-in Attempts — 7 Day Trend</text>
+
+  <polyline points="590,400 640,380 690,390 740,340 790,300 840,260 890,220" fill="none" stroke="#4299e1" stroke-width="3"/>
+  <polyline points="590,420 640,415 690,410 740,405 790,395 840,300 890,270" fill="none" stroke="#f56565" stroke-width="3"/>
+
+  <circle cx="590" cy="400" r="4" fill="#4299e1"/><circle cx="640" cy="380" r="4" fill="#4299e1"/>
+  <circle cx="690" cy="390" r="4" fill="#4299e1"/><circle cx="740" cy="340" r="4" fill="#4299e1"/>
+  <circle cx="790" cy="300" r="4" fill="#4299e1"/><circle cx="840" cy="260" r="4" fill="#4299e1"/>
+  <circle cx="890" cy="220" r="4" fill="#4299e1"/>
+
+  <circle cx="590" cy="420" r="4" fill="#f56565"/><circle cx="640" cy="415" r="4" fill="#f56565"/>
+  <circle cx="690" cy="410" r="4" fill="#f56565"/><circle cx="740" cy="405" r="4" fill="#f56565"/>
+  <circle cx="790" cy="395" r="4" fill="#f56565"/><circle cx="840" cy="300" r="4" fill="#f56565"/>
+  <circle cx="890" cy="270" r="4" fill="#f56565"/>
+
+  <text x="570" y="450" font-size="11" fill="#4299e1">— Successful sign-ins</text>
+  <text x="750" y="450" font-size="11" fill="#f56565">— Failed sign-ins (rising trend flagged)</text>
+
+  <!-- Incidents table -->
+  <rect x="30" y="490" width="1040" height="260" rx="10" fill="#1a2436" stroke="#2d3a52" stroke-width="1"/>
+  <text x="50" y="518" font-size="14" font-weight="700" fill="#ffffff">Top Open Incidents</text>
+
+  <text x="50" y="548" font-size="11" fill="#718096" font-weight="700">SEVERITY</text>
+  <text x="160" y="548" font-size="11" fill="#718096" font-weight="700">INCIDENT</text>
+  <text x="560" y="548" font-size="11" fill="#718096" font-weight="700">USER / HOST</text>
+  <text x="770" y="548" font-size="11" fill="#718096" font-weight="700">MITRE TECHNIQUE</text>
+  <text x="960" y="548" font-size="11" fill="#718096" font-weight="700">STATUS</text>
+  <line x1="50" y1="558" x2="1070" y2="558" stroke="#2d3a52" stroke-width="1"/>
+
+  <rect x="50" y="572" width="80" height="22" rx="4" fill="#e53e3e"/>
+  <text x="65" y="588" font-size="11" fill="#fff">Critical</text>
+  <text x="160" y="588" font-size="12" fill="#e2e8f0">LSASS memory access from unusual process</text>
+  <text x="560" y="588" font-size="12" fill="#a0aec0">WKS-FIN-014</text>
+  <text x="770" y="588" font-size="11" fill="#a0aec0">T1003.001</text>
+  <text x="960" y="588" font-size="12" fill="#f6ad55">Investigating</text>
+
+  <rect x="50" y="602" width="80" height="22" rx="4" fill="#e53e3e"/>
+  <text x="65" y="618" font-size="11" fill="#fff">Critical</text>
+  <text x="160" y="618" font-size="12" fill="#e2e8f0">Mass file rename matching ransomware pattern</text>
+  <text x="560" y="618" font-size="12" fill="#a0aec0">WKS-HR-008</text>
+  <text x="770" y="618" font-size="11" fill="#a0aec0">T1486</text>
+  <text x="960" y="618" font-size="12" fill="#fc8181">New</text>
+
+  <rect x="50" y="632" width="80" height="22" rx="4" fill="#dd6b20"/>
+  <text x="65" y="648" font-size="11" fill="#fff">High</text>
+  <text x="160" y="648" font-size="12" fill="#e2e8f0">Impossible travel — TR to AE within 40 min</text>
+  <text x="560" y="648" font-size="12" fill="#a0aec0">j.hassan@corp</text>
+  <text x="770" y="648" font-size="11" fill="#a0aec0">Identity Protection</text>
+  <text x="960" y="648" font-size="12" fill="#68d391">Contained</text>
+
+  <rect x="50" y="662" width="80" height="22" rx="4" fill="#dd6b20"/>
+  <text x="65" y="678" font-size="11" fill="#fff">High</text>
+  <text x="160" y="678" font-size="12" fill="#e2e8f0">New admin added outside change window</text>
+  <text x="560" y="678" font-size="12" fill="#a0aec0">SVC-DEPLOY</text>
+  <text x="770" y="678" font-size="11" fill="#a0aec0">Privilege Escalation</text>
+  <text x="960" y="678" font-size="12" fill="#f6ad55">Investigating</text>
+
+  <rect x="50" y="692" width="80" height="22" rx="4" fill="#d69e2e"/>
+  <text x="65" y="708" font-size="11" fill="#fff">Medium</text>
+  <text x="160" y="708" font-size="12" fill="#e2e8f0">Sustained beaconing to newly registered domain</text>
+  <text x="560" y="708" font-size="12" fill="#a0aec0">WKS-IT-002</text>
+  <text x="770" y="708" font-size="11" fill="#a0aec0">T1071.001</text>
+  <text x="960" y="708" font-size="12" fill="#68d391">Contained</text>
+
+  <text x="50" y="738" font-size="11" fill="#4a5568">Mock data for portfolio demonstration — built to visualize Azure AD Identity Protection + Sentinel-style triage view</text>
+</svg>

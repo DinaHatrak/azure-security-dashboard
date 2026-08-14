@@ -1,0 +1,95 @@
+<svg viewBox="0 0 1100 610" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1100" height="610" fill="#ffffff"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1100" height="60" fill="#1a365d"/>
+  <text x="30" y="37" font-size="20" font-weight="700" fill="#ffffff">Executive Security Summary — Weekly Report</text>
+  <text x="900" y="37" font-size="12" fill="#bee3f8">Week 33, 2026</text>
+
+  <!-- Posture score -->
+  <rect x="30" y="85" width="280" height="220" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="50" y="112" font-size="13" font-weight="700" fill="#2d3748">Security Posture Score</text>
+  <circle cx="170" cy="205" r="62" fill="none" stroke="#e2e8f0" stroke-width="14"/>
+  <circle cx="170" cy="205" r="62" fill="none" stroke="#38a169" stroke-width="14" stroke-dasharray="318" stroke-dashoffset="54" transform="rotate(-90 170 205)"/>
+  <text x="170" y="200" text-anchor="middle" font-size="30" font-weight="700" fill="#276749">83</text>
+  <text x="170" y="220" text-anchor="middle" font-size="11" fill="#718096">out of 100</text>
+  <text x="170" y="288" text-anchor="middle" font-size="11" fill="#38a169">▲ 4 pts vs last week</text>
+
+  <!-- Incidents trend -->
+  <rect x="330" y="85" width="360" height="220" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="350" y="112" font-size="13" font-weight="700" fill="#2d3748">Incidents by Week (8-week trend)</text>
+  <polyline points="360,240 400,225 440,235 480,200 520,180 560,190 600,150 640,140"
+    fill="none" stroke="#3182ce" stroke-width="3"/>
+  <circle cx="360" cy="240" r="4" fill="#3182ce"/><circle cx="400" cy="225" r="4" fill="#3182ce"/>
+  <circle cx="440" cy="235" r="4" fill="#3182ce"/><circle cx="480" cy="200" r="4" fill="#3182ce"/>
+  <circle cx="520" cy="180" r="4" fill="#3182ce"/><circle cx="560" cy="190" r="4" fill="#3182ce"/>
+  <circle cx="600" cy="150" r="4" fill="#3182ce"/><circle cx="640" cy="140" r="4" fill="#3182ce"/>
+  <line x1="350" y1="260" x2="670" y2="260" stroke="#cbd5e0" stroke-width="1"/>
+  <text x="350" y="278" font-size="10" fill="#a0aec0">W26</text>
+  <text x="640" y="278" font-size="10" fill="#a0aec0">W33</text>
+
+  <!-- MTTR -->
+  <rect x="710" y="85" width="360" height="220" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="730" y="112" font-size="13" font-weight="700" fill="#2d3748">Mean Time to Respond (MTTR)</text>
+  <text x="730" y="170" font-size="40" font-weight="700" fill="#2b6cb0">38 min</text>
+  <text x="730" y="195" font-size="12" fill="#718096">Target: &lt; 60 min for High/Critical</text>
+  <rect x="730" y="210" width="320" height="16" rx="8" fill="#e2e8f0"/>
+  <rect x="730" y="210" width="210" height="16" rx="8" fill="#38a169"/>
+  <text x="730" y="250" font-size="11" fill="#718096">63% of the 60-min target used — within SLA</text>
+
+  <!-- Top categories -->
+  <rect x="30" y="330" width="500" height="250" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="50" y="358" font-size="13" font-weight="700" fill="#2d3748">Top Incident Categories (This Week)</text>
+
+  <text x="60" y="395" font-size="12" fill="#4a5568">Phishing / Credential Theft</text>
+  <rect x="270" y="382" width="230" height="16" rx="4" fill="#e2e8f0"/>
+  <rect x="270" y="382" width="170" height="16" rx="4" fill="#3182ce"/>
+  <text x="510" y="395" font-size="11" fill="#4a5568">38%</text>
+
+  <text x="60" y="425" font-size="12" fill="#4a5568">Malware / Endpoint</text>
+  <rect x="270" y="412" width="230" height="16" rx="4" fill="#e2e8f0"/>
+  <rect x="270" y="412" width="120" height="16" rx="4" fill="#3182ce"/>
+  <text x="510" y="425" font-size="11" fill="#4a5568">27%</text>
+
+  <text x="60" y="455" font-size="12" fill="#4a5568">Identity / Sign-in Anomaly</text>
+  <rect x="270" y="442" width="230" height="16" rx="4" fill="#e2e8f0"/>
+  <rect x="270" y="442" width="95" height="16" rx="4" fill="#3182ce"/>
+  <text x="510" y="455" font-size="11" fill="#4a5568">21%</text>
+
+  <text x="60" y="485" font-size="12" fill="#4a5568">Policy Violation (USB/Data)</text>
+  <rect x="270" y="472" width="230" height="16" rx="4" fill="#e2e8f0"/>
+  <rect x="270" y="472" width="50" height="16" rx="4" fill="#3182ce"/>
+  <text x="510" y="485" font-size="11" fill="#4a5568">9%</text>
+
+  <text x="60" y="515" font-size="12" fill="#4a5568">Other</text>
+  <rect x="270" y="502" width="230" height="16" rx="4" fill="#e2e8f0"/>
+  <rect x="270" y="502" width="25" height="16" rx="4" fill="#3182ce"/>
+  <text x="510" y="515" font-size="11" fill="#4a5568">5%</text>
+
+  <text x="50" y="545" font-size="10.5" fill="#a0aec0">Recommendation: phishing remains the top vector —</text>
+  <text x="50" y="561" font-size="10.5" fill="#a0aec0">prioritize awareness training refresh next cycle</text>
+
+  <!-- Compliance -->
+  <rect x="550" y="330" width="520" height="250" rx="10" fill="#f7fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="570" y="358" font-size="13" font-weight="700" fill="#2d3748">Control Coverage Checklist</text>
+
+  <circle cx="580" cy="385" r="7" fill="#38a169"/>
+  <text x="600" y="390" font-size="12" fill="#2d3748">MFA enforced on all privileged accounts</text>
+
+  <circle cx="580" cy="412" r="7" fill="#38a169"/>
+  <text x="600" y="417" font-size="12" fill="#2d3748">Detection coverage mapped to MITRE ATT&amp;CK (7 techniques)</text>
+
+  <circle cx="580" cy="439" r="7" fill="#38a169"/>
+  <text x="600" y="444" font-size="12" fill="#2d3748">Incident response playbooks documented (5 scenarios)</text>
+
+  <circle cx="580" cy="466" r="7" fill="#ecc94b"/>
+  <text x="600" y="471" font-size="12" fill="#2d3748">Guest network isolation — validated, pending re-test</text>
+
+  <circle cx="580" cy="493" r="7" fill="#e53e3e"/>
+  <text x="600" y="498" font-size="12" fill="#2d3748">DLP tooling for mass-download alerts — not yet deployed</text>
+
+  <text x="570" y="535" font-size="10.5" fill="#a0aec0">3 of 5 controls fully validated — DLP deployment is next</text>
+  <text x="570" y="551" font-size="10.5" fill="#a0aec0">quarter's priority item</text>
+
+  <text x="550" y="595" font-size="10" fill="#cbd5e0">Mock data for portfolio demonstration purposes</text>
+</svg>
